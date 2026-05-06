@@ -50,6 +50,7 @@ nx.draw(
 )
 
 plt.title("Graph Representation")
+plt.savefig('graph_visualization.png')
 plt.show()
 
 print("BFS:", bfs(graph, 'A')) 
